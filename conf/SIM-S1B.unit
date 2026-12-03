@@ -1,0 +1,3299 @@
+{
+    "nodes": [
+        {
+            "dict": {
+                "cache": "6F7DDE4D",
+                "fields": [
+                    {
+                        "name": "label",
+                        "title": "label",
+                        "type": "string"
+                    },
+                    {
+                        "name": "sys",
+                        "title": "sys",
+                        "type": "group"
+                    },
+                    {
+                        "name": "sys.reconf",
+                        "title": "Reset configuration",
+                        "type": "command"
+                    },
+                    {
+                        "name": "sys.mute",
+                        "title": "Stop data broadcast",
+                        "type": "command"
+                    },
+                    {
+                        "name": "sys.unmute",
+                        "title": "Start data broadcast",
+                        "type": "command"
+                    },
+                    {
+                        "name": "ident",
+                        "title": "Identity",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ident.callsign",
+                        "title": "callsign",
+                        "type": "string"
+                    },
+                    {
+                        "name": "ident.vtype",
+                        "title": "vtype",
+                        "type": "option",
+                        "units": "UAV,GCS"
+                    },
+                    {
+                        "name": "ident.vcp",
+                        "title": "vcp",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ident.vcp.enable",
+                        "title": "enable",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "array": 4,
+                        "name": "ident.vcp.id",
+                        "title": "id",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "ident.id",
+                        "title": "id",
+                        "type": "string"
+                    },
+                    {
+                        "name": "telemetry",
+                        "title": "Telemetry",
+                        "type": "group"
+                    },
+                    {
+                        "name": "telemetry.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,auto,always"
+                    },
+                    {
+                        "name": "telemetry.rate",
+                        "title": "rate",
+                        "type": "option",
+                        "units": "10Hz,1Hz,5Hz,20Hz,50Hz"
+                    },
+                    {
+                        "name": "telemetry.broadcast",
+                        "title": "broadcast",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data",
+                        "title": "data",
+                        "type": "group"
+                    },
+                    {
+                        "name": "telemetry.data.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "default,minimal,normal,none"
+                    },
+                    {
+                        "name": "telemetry.data.sync",
+                        "title": "sync",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data.usr",
+                        "title": "usr",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data.usrb",
+                        "title": "usrb",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data.usrc",
+                        "title": "usrc",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data.usrw",
+                        "title": "usrw",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data.usrf",
+                        "title": "usrf",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data.usrx",
+                        "title": "usrx",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data.scr",
+                        "title": "scr",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data.srcs",
+                        "title": "srcs",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data.cam",
+                        "title": "cam",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data.ats",
+                        "title": "ats",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data.haps",
+                        "title": "haps",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data.geo",
+                        "title": "geo",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "telemetry.data.swarm",
+                        "title": "swarm",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "array": 24,
+                        "name": "telemetry.data.aux",
+                        "title": "aux",
+                        "type": "bind"
+                    },
+                    {
+                        "name": "ins",
+                        "title": "INS",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.rebias",
+                        "title": "Reset IMU bias",
+                        "type": "command"
+                    },
+                    {
+                        "name": "ins.remag",
+                        "title": "Reset magnetometer",
+                        "type": "command"
+                    },
+                    {
+                        "name": "ins.rebaro",
+                        "title": "Reset barometer",
+                        "type": "command"
+                    },
+                    {
+                        "name": "ins.reset",
+                        "title": "Full reset",
+                        "type": "command"
+                    },
+                    {
+                        "name": "ins.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,local,primary,secondary,failsafe,auxillary"
+                    },
+                    {
+                        "name": "ins.debug",
+                        "title": "debug",
+                        "type": "option",
+                        "units": "off,info,status,full"
+                    },
+                    {
+                        "name": "ins.align",
+                        "title": "align",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.align.roll",
+                        "title": "roll",
+                        "type": "real",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "ins.align.pitch",
+                        "title": "pitch",
+                        "type": "real",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "ins.align.yaw",
+                        "title": "yaw",
+                        "type": "real",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "ins.offset",
+                        "title": "offset",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.offset.imu",
+                        "title": "imu",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.offset.imu.x",
+                        "title": "x",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.imu.y",
+                        "title": "y",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.imu.z",
+                        "title": "z",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.gps",
+                        "title": "gps",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.offset.gps.x",
+                        "title": "x",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.gps.y",
+                        "title": "y",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.gps.z",
+                        "title": "z",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.rng",
+                        "title": "rng",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.offset.rng.x",
+                        "title": "x",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.rng.y",
+                        "title": "y",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.rng.z",
+                        "title": "z",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.flow",
+                        "title": "flow",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.offset.flow.x",
+                        "title": "x",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.flow.y",
+                        "title": "y",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.flow.z",
+                        "title": "z",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.ev",
+                        "title": "ev",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.offset.ev.x",
+                        "title": "x",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.ev.y",
+                        "title": "y",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.offset.ev.z",
+                        "title": "z",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.gyro",
+                        "title": "gyro",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.gyro.lpf",
+                        "title": "lpf",
+                        "type": "word",
+                        "units": "Hz"
+                    },
+                    {
+                        "name": "ins.gyro.nf",
+                        "title": "nf",
+                        "type": "word",
+                        "units": "Hz"
+                    },
+                    {
+                        "name": "ins.gyro.nfbw",
+                        "title": "nfbw",
+                        "type": "word",
+                        "units": "Hz"
+                    },
+                    {
+                        "name": "ins.gyro.dlpf",
+                        "title": "dlpf",
+                        "type": "word",
+                        "units": "Hz"
+                    },
+                    {
+                        "name": "ins.acc",
+                        "title": "acc",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.acc.lpf",
+                        "title": "lpf",
+                        "type": "word",
+                        "units": "Hz"
+                    },
+                    {
+                        "name": "ins.acc.grav",
+                        "title": "grav",
+                        "type": "option",
+                        "units": "auto,off"
+                    },
+                    {
+                        "name": "ins.mag",
+                        "title": "mag",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.mag.est",
+                        "title": "est",
+                        "type": "option",
+                        "units": "auto,heading,init,disable"
+                    },
+                    {
+                        "name": "ins.mag.decl",
+                        "title": "decl",
+                        "type": "option",
+                        "units": "auto,constant,mandala,disabled"
+                    },
+                    {
+                        "name": "ins.mag.dv",
+                        "title": "dv",
+                        "type": "real",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "ins.pos",
+                        "title": "pos",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.pos.hsrc",
+                        "title": "hsrc",
+                        "type": "option",
+                        "units": "baro,gps,range,vision"
+                    },
+                    {
+                        "name": "ins.pos.gnss",
+                        "title": "gnss",
+                        "type": "option",
+                        "units": "auto,manual,always,disabled"
+                    },
+                    {
+                        "name": "ins.pos.gate",
+                        "title": "gate",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "ins.pos.sacc",
+                        "title": "sacc",
+                        "type": "byte",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "ins.pos.dist",
+                        "title": "dist",
+                        "type": "word",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.pos.bearing",
+                        "title": "bearing",
+                        "type": "byte",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "ins.air",
+                        "title": "air",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.air.baro",
+                        "title": "baro",
+                        "type": "option",
+                        "units": "sensor,off"
+                    },
+                    {
+                        "name": "ins.air.pitot",
+                        "title": "pitot",
+                        "type": "option",
+                        "units": "sensor,mandala,raw,blocked"
+                    },
+                    {
+                        "name": "ins.air.min",
+                        "title": "min",
+                        "type": "byte",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "ins.agl",
+                        "title": "agl",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.agl.min",
+                        "title": "min",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.agl.max",
+                        "title": "max",
+                        "type": "word",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.agl.spd",
+                        "title": "spd",
+                        "type": "word",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "ins.agl.gnd",
+                        "title": "gnd",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.agl.aid",
+                        "title": "aid",
+                        "type": "word",
+                        "units": "m"
+                    },
+                    {
+                        "name": "ins.tune",
+                        "title": "tune",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.tune.stats",
+                        "title": "stats",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "ins.tune.acc",
+                        "title": "acc",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.tune.acc.noise",
+                        "title": "noise",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.acc.bias_p_noise",
+                        "title": "bias_p_noise",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.gyro",
+                        "title": "gyro",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.tune.gyro.noise",
+                        "title": "noise",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.gyro.bias_p_noise",
+                        "title": "bias_p_noise",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.gyro.bias_lim",
+                        "title": "bias_lim",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.baro",
+                        "title": "baro",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.tune.baro.innov_gate",
+                        "title": "innov_gate",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.gravity",
+                        "title": "gravity",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.tune.gravity.noise",
+                        "title": "noise",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.learning_control",
+                        "title": "learning_control",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.tune.learning_control.lim",
+                        "title": "lim",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.learning_control.learn_acc_lim",
+                        "title": "learn_acc_lim",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.learning_control.learn_gyr_lim",
+                        "title": "learn_gyr_lim",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.learning_control.learn_tc",
+                        "title": "learn_tc",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.gps",
+                        "title": "gps",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.tune.gps.vel_noise",
+                        "title": "vel_noise",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.gps.pos_noise",
+                        "title": "pos_noise",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.gps.vel_innov_gate",
+                        "title": "vel_innov_gate",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.gps.pos_innov_gate",
+                        "title": "pos_innov_gate",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.mag",
+                        "title": "mag",
+                        "type": "group"
+                    },
+                    {
+                        "name": "ins.tune.mag.mag_noise",
+                        "title": "mag_noise",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.mag.mag_innov_gate",
+                        "title": "mag_innov_gate",
+                        "type": "real"
+                    },
+                    {
+                        "name": "ins.tune.mag.mag_acc_gate",
+                        "title": "mag_acc_gate",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva",
+                        "title": "Autopilot",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,local,primary,secondary,failsafe,auxillary"
+                    },
+                    {
+                        "name": "shiva.init",
+                        "title": "init",
+                        "type": "group"
+                    },
+                    {
+                        "array": 16,
+                        "name": "shiva.init.bind",
+                        "title": "bind",
+                        "type": "bind"
+                    },
+                    {
+                        "array": 16,
+                        "name": "shiva.init.value",
+                        "title": "value",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.perf",
+                        "title": "Perf",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.perf.type",
+                        "title": "type",
+                        "type": "option",
+                        "units": "CTOL,VTOL"
+                    },
+                    {
+                        "name": "shiva.perf.VC",
+                        "title": "VC",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.perf.VSO",
+                        "title": "VSO",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.perf.VSI",
+                        "title": "VSI",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.perf.VFE",
+                        "title": "VFE",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.perf.VY",
+                        "title": "VY",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.perf.VNO",
+                        "title": "VNO",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.perf.VNE",
+                        "title": "VNE",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.perf.GS",
+                        "title": "GS",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.perf.altitude",
+                        "title": "altitude",
+                        "type": "word",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.perf.radius",
+                        "title": "radius",
+                        "type": "word",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.perf.ld",
+                        "title": "ld",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.perf.climb",
+                        "title": "climb",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.perf.sink",
+                        "title": "sink",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.perf.acc",
+                        "title": "acc",
+                        "type": "byte",
+                        "units": "m/s^2"
+                    },
+                    {
+                        "name": "shiva.perf.mtow",
+                        "title": "mtow",
+                        "type": "word",
+                        "units": "kg"
+                    },
+                    {
+                        "name": "shiva.perf.fuel",
+                        "title": "fuel",
+                        "type": "word",
+                        "units": "kg"
+                    },
+                    {
+                        "name": "shiva.perf.endurance",
+                        "title": "endurance",
+                        "type": "word",
+                        "units": "min"
+                    },
+                    {
+                        "name": "shiva.roll",
+                        "title": "Roll",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.roll.tc",
+                        "title": "tc",
+                        "type": "real",
+                        "units": "s"
+                    },
+                    {
+                        "name": "shiva.roll.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.roll.Ki",
+                        "title": "Ki",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.roll.Kd",
+                        "title": "Kd",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.roll.Kff",
+                        "title": "Kff",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.roll.Lp",
+                        "title": "Lp",
+                        "type": "real",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "shiva.roll.Li",
+                        "title": "Li",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.roll.Lo",
+                        "title": "Lo",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.roll.rdiff",
+                        "title": "rdiff",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.roll.ifactor",
+                        "title": "ifactor",
+                        "type": "word",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "shiva.roll.ktas",
+                        "title": "ktas",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "shiva.roll.trim",
+                        "title": "trim",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.roll.trim.low",
+                        "title": "low",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.roll.trim.high",
+                        "title": "high",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.roll.trim.flaps",
+                        "title": "flaps",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.roll.gain",
+                        "title": "gain",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.roll.gain.low",
+                        "title": "low",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.roll.gain.high",
+                        "title": "high",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.roll.gain.flaps",
+                        "title": "flaps",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.roll.gain.stab",
+                        "title": "stab",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.roll.cmd",
+                        "title": "cmd",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.roll.cmd.max",
+                        "title": "max",
+                        "type": "real",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.roll.cmd.slew",
+                        "title": "slew",
+                        "type": "word",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "shiva.roll.cmd.diff",
+                        "title": "diff",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.roll.cmd.offset",
+                        "title": "offset",
+                        "type": "real",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.pitch",
+                        "title": "Pitch",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.pitch.tc",
+                        "title": "tc",
+                        "type": "real",
+                        "units": "s"
+                    },
+                    {
+                        "name": "shiva.pitch.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.pitch.Ki",
+                        "title": "Ki",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.pitch.Kd",
+                        "title": "Kd",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.pitch.Kff",
+                        "title": "Kff",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.pitch.Lp",
+                        "title": "Lp",
+                        "type": "real",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "shiva.pitch.Li",
+                        "title": "Li",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.pitch.Lo",
+                        "title": "Lo",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.pitch.rdiff",
+                        "title": "rdiff",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.pitch.ifactor",
+                        "title": "ifactor",
+                        "type": "word",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "shiva.pitch.ktas",
+                        "title": "ktas",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "shiva.pitch.trim",
+                        "title": "trim",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.pitch.trim.low",
+                        "title": "low",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.pitch.trim.high",
+                        "title": "high",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.pitch.trim.flaps",
+                        "title": "flaps",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.pitch.trim.stab",
+                        "title": "stab",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.pitch.gain",
+                        "title": "gain",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.pitch.gain.low",
+                        "title": "low",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.pitch.gain.high",
+                        "title": "high",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.pitch.gain.flaps",
+                        "title": "flaps",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.pitch.cmd",
+                        "title": "cmd",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.pitch.cmd.max",
+                        "title": "max",
+                        "type": "real",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.pitch.cmd.slew",
+                        "title": "slew",
+                        "type": "word",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "shiva.pitch.cmd.diff",
+                        "title": "diff",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.pitch.cmd.offset",
+                        "title": "offset",
+                        "type": "real",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.yaw",
+                        "title": "Yaw",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.yaw.tc",
+                        "title": "tc",
+                        "type": "real",
+                        "units": "s"
+                    },
+                    {
+                        "name": "shiva.yaw.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.yaw.Ki",
+                        "title": "Ki",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.yaw.Kd",
+                        "title": "Kd",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.yaw.Kff",
+                        "title": "Kff",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.yaw.Lp",
+                        "title": "Lp",
+                        "type": "real",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "shiva.yaw.Li",
+                        "title": "Li",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.yaw.Lo",
+                        "title": "Lo",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.yaw.rdiff",
+                        "title": "rdiff",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.yaw.ifactor",
+                        "title": "ifactor",
+                        "type": "word",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "shiva.yaw.ktas",
+                        "title": "ktas",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "shiva.yaw.trim",
+                        "title": "trim",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.yaw.trim.low",
+                        "title": "low",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.yaw.trim.high",
+                        "title": "high",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.yaw.trim.flaps",
+                        "title": "flaps",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.yaw.trim.zero",
+                        "title": "zero",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.yaw.gain",
+                        "title": "gain",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.yaw.gain.low",
+                        "title": "low",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.yaw.gain.high",
+                        "title": "high",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.yaw.gain.flaps",
+                        "title": "flaps",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.yaw.slip",
+                        "title": "slip",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.yaw.slip.type",
+                        "title": "type",
+                        "type": "option",
+                        "units": "acc,sensor"
+                    },
+                    {
+                        "name": "shiva.yaw.slip.gain",
+                        "title": "gain",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.yaw.slip.turn",
+                        "title": "turn",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.yaw.slew",
+                        "title": "slew",
+                        "type": "word",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "shiva.bearing",
+                        "title": "Bearing",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.bearing.dist",
+                        "title": "dist",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.bearing.damp",
+                        "title": "damp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.bearing.radius",
+                        "title": "radius",
+                        "type": "word",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.bearing.trig",
+                        "title": "trig",
+                        "type": "word",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "shiva.bearing.topt",
+                        "title": "topt",
+                        "type": "option",
+                        "units": "optimized,shortest"
+                    },
+                    {
+                        "name": "shiva.bearing.est",
+                        "title": "est",
+                        "type": "option",
+                        "units": "vel,yaw"
+                    },
+                    {
+                        "name": "shiva.spd",
+                        "title": "Speed",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.spd.tc",
+                        "title": "tc",
+                        "type": "real",
+                        "units": "s"
+                    },
+                    {
+                        "name": "shiva.spd.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.spd.Ki",
+                        "title": "Ki",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.spd.Li",
+                        "title": "Li",
+                        "type": "byte",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.spd.weight",
+                        "title": "weight",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.spd.wgain",
+                        "title": "wgain",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.spd.slew",
+                        "title": "slew",
+                        "type": "real",
+                        "units": "m/s^2"
+                    },
+                    {
+                        "name": "shiva.spd.est",
+                        "title": "est",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.spd.est.type",
+                        "title": "type",
+                        "type": "option",
+                        "units": "sensor,vel"
+                    },
+                    {
+                        "name": "shiva.spd.est.err",
+                        "title": "err",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.spd.est.proc",
+                        "title": "proc",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.spd.est.bias",
+                        "title": "bias",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.spd.est.lpf",
+                        "title": "lpf",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.alt",
+                        "title": "Altitude",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.alt.tc",
+                        "title": "tc",
+                        "type": "real",
+                        "units": "s"
+                    },
+                    {
+                        "name": "shiva.alt.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.alt.Ki",
+                        "title": "Ki",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.alt.gain",
+                        "title": "gain",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.alt.gain.roll",
+                        "title": "roll",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.alt.gain.climb",
+                        "title": "climb",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.alt.gain.sink",
+                        "title": "sink",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.alt.slew",
+                        "title": "slew",
+                        "type": "real",
+                        "units": "m/s^2"
+                    },
+                    {
+                        "name": "shiva.swarm",
+                        "title": "Swarm",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.swarm.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,master,slave"
+                    },
+                    {
+                        "name": "shiva.swarm.id",
+                        "title": "id",
+                        "type": "word"
+                    },
+                    {
+                        "name": "shiva.swarm.offset",
+                        "title": "Offset",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.swarm.offset.dx",
+                        "title": "dx",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.swarm.offset.dy",
+                        "title": "dy",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.swarm.offset.dz",
+                        "title": "dz",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.swarm.bearing",
+                        "title": "Bearing",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.swarm.bearing.tc",
+                        "title": "tc",
+                        "type": "real",
+                        "units": "s"
+                    },
+                    {
+                        "name": "shiva.swarm.bearing.kp",
+                        "title": "kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.swarm.bearing.limit",
+                        "title": "limit",
+                        "type": "real",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.swarm.speed",
+                        "title": "Speed",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.swarm.speed.kp",
+                        "title": "kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.swarm.speed.lp",
+                        "title": "lp",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.eng",
+                        "title": "Engine",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.eng.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.eng.Kd",
+                        "title": "Kd",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.eng.Ki",
+                        "title": "Ki",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.eng.gain",
+                        "title": "gain",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.eng.gain.Kff",
+                        "title": "Kff",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.eng.gain.min",
+                        "title": "min",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.eng.rpm",
+                        "title": "rpm",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.eng.rpm.cruise",
+                        "title": "cruise",
+                        "type": "dword",
+                        "units": "rpm"
+                    },
+                    {
+                        "name": "shiva.eng.rpm.max",
+                        "title": "max",
+                        "type": "dword",
+                        "units": "rpm"
+                    },
+                    {
+                        "name": "shiva.eng.rpm.min",
+                        "title": "min",
+                        "type": "dword",
+                        "units": "rpm"
+                    },
+                    {
+                        "name": "shiva.eng.rpm.slew",
+                        "title": "slew",
+                        "type": "word",
+                        "units": "rpm/s"
+                    },
+                    {
+                        "name": "shiva.eng.rpm.start",
+                        "title": "start",
+                        "type": "word",
+                        "units": "rpm/s"
+                    },
+                    {
+                        "name": "shiva.eng.rpm.filter",
+                        "title": "filter",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.eng.rpm.filter.err",
+                        "title": "err",
+                        "type": "word",
+                        "units": "rpm"
+                    },
+                    {
+                        "name": "shiva.eng.rpm.filter.proc",
+                        "title": "proc",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.eng.rpm.filter.rate",
+                        "title": "rate",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.eng.thr",
+                        "title": "thr",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.eng.thr.max",
+                        "title": "max",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.eng.thr.min",
+                        "title": "min",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.eng.thr.slew",
+                        "title": "slew",
+                        "type": "byte",
+                        "units": "%/s"
+                    },
+                    {
+                        "name": "shiva.eng.thr.start",
+                        "title": "start",
+                        "type": "byte",
+                        "units": "%/s"
+                    },
+                    {
+                        "name": "shiva.eng.thr.fuel",
+                        "title": "fuel",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.eng.prop",
+                        "title": "prop",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.eng.prop.max",
+                        "title": "max",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.eng.prop.min",
+                        "title": "min",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.eng.prop.slew",
+                        "title": "slew",
+                        "type": "byte",
+                        "units": "%/s"
+                    },
+                    {
+                        "name": "shiva.eng.prop.start",
+                        "title": "start",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.eng.prop.gain",
+                        "title": "gain",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.eng.glider",
+                        "title": "glider",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.eng.glider.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.eng.glider.Kd",
+                        "title": "Kd",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.eng.glider.Ki",
+                        "title": "Ki",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.eng.starter",
+                        "title": "starter",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.eng.starter.pause",
+                        "title": "pause",
+                        "type": "real",
+                        "units": "s"
+                    },
+                    {
+                        "name": "shiva.eng.starter.time",
+                        "title": "time",
+                        "type": "real",
+                        "units": "s"
+                    },
+                    {
+                        "name": "shiva.eng.starter.thr",
+                        "title": "thr",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.taxi",
+                        "title": "Taxi",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.taxi.str",
+                        "title": "Steering",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.taxi.str.tc",
+                        "title": "tc",
+                        "type": "real",
+                        "units": "s"
+                    },
+                    {
+                        "name": "shiva.taxi.str.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.taxi.str.Ki",
+                        "title": "Ki",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.taxi.str.Kff",
+                        "title": "Kff",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.taxi.str.Lp",
+                        "title": "Lp",
+                        "type": "real",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "shiva.taxi.str.Li",
+                        "title": "Li",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.taxi.str.gain",
+                        "title": "gain",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.taxi.track",
+                        "title": "Track",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.taxi.track.dist",
+                        "title": "dist",
+                        "type": "real",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.taxi.track.damp",
+                        "title": "damp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.taxi.track.trig",
+                        "title": "trig",
+                        "type": "word",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.taxi.brakes",
+                        "title": "Brakes",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.taxi.brakes.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.taxi.brakes.Kd",
+                        "title": "Kd",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.flaps",
+                        "title": "Flaps",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.flaps.max",
+                        "title": "max",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.flaps.min",
+                        "title": "min",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.flaps.step",
+                        "title": "step",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.flaps.takeoff",
+                        "title": "takeoff",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.flaps.approach",
+                        "title": "approach",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.flaps.final",
+                        "title": "final",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.flaps.ld",
+                        "title": "ld",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.airbrk",
+                        "title": "Airbr",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.airbrk.tecs",
+                        "title": "tecs",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.airbrk.tecs.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.airbrk.tecs.Lo",
+                        "title": "Lo",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.airbrk.dist",
+                        "title": "dist",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.airbrk.dist.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.airbrk.dist.Ki",
+                        "title": "Ki",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.airbrk.dist.Lp",
+                        "title": "Lp",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.airbrk.dist.Li",
+                        "title": "Li",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.airbrk.dist.Lo",
+                        "title": "Lo",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.airbrk.dist.bias",
+                        "title": "bias",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.hover",
+                        "title": "Hover",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.hover.tc",
+                        "title": "tc",
+                        "type": "real",
+                        "units": "s"
+                    },
+                    {
+                        "name": "shiva.hover.pitch",
+                        "title": "pitch",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.hover.pitch.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.hover.pitch.Ki",
+                        "title": "Ki",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.hover.pitch.Kd",
+                        "title": "Kd",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.hover.pitch.Kff",
+                        "title": "Kff",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.hover.pitch.Li",
+                        "title": "Li",
+                        "type": "byte",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.hover.roll",
+                        "title": "roll",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.hover.roll.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.hover.roll.Ki",
+                        "title": "Ki",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.hover.roll.Kd",
+                        "title": "Kd",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.hover.roll.Kff",
+                        "title": "Kff",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.hover.roll.Li",
+                        "title": "Li",
+                        "type": "byte",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.safety",
+                        "title": "Safety",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.safety.timeout",
+                        "title": "timeout",
+                        "type": "word",
+                        "units": "s"
+                    },
+                    {
+                        "name": "shiva.safety.stab",
+                        "title": "stab",
+                        "type": "word"
+                    },
+                    {
+                        "name": "shiva.safety.geo",
+                        "title": "geo",
+                        "type": "option",
+                        "units": "off,report,avoid"
+                    },
+                    {
+                        "name": "shiva.guide",
+                        "title": "Guide",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.guide.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "shiva.guide.altitude",
+                        "title": "altitude",
+                        "type": "word",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.guide.slope",
+                        "title": "slope",
+                        "type": "byte",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.guide.sgain",
+                        "title": "sgain",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.guide.thr",
+                        "title": "thr",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.guide.acc",
+                        "title": "acc",
+                        "type": "byte",
+                        "units": "m/s^2"
+                    },
+                    {
+                        "name": "shiva.guide.vcp",
+                        "title": "vcp",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "shiva.takeoff",
+                        "title": "Takeoff",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.takeoff.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "runway,launcher,helipad"
+                    },
+                    {
+                        "name": "shiva.takeoff.check",
+                        "title": "check",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.takeoff.check.pwr",
+                        "title": "pwr",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "shiva.takeoff.check.hdg",
+                        "title": "hdg",
+                        "type": "byte",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.takeoff.check.xtrack",
+                        "title": "xtrack",
+                        "type": "byte",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.takeoff.run",
+                        "title": "run",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.takeoff.run.speed",
+                        "title": "speed",
+                        "type": "byte",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.takeoff.run.pitch",
+                        "title": "pitch",
+                        "type": "byte",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.takeoff.run.prop",
+                        "title": "prop",
+                        "type": "byte",
+                        "units": "%/s"
+                    },
+                    {
+                        "name": "shiva.takeoff.run.rud",
+                        "title": "rud",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "shiva.takeoff.climb",
+                        "title": "climb",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.takeoff.climb.pitch",
+                        "title": "pitch",
+                        "type": "byte",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.takeoff.climb.altitude",
+                        "title": "altitude",
+                        "type": "byte",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.takeoff.climb.thr",
+                        "title": "thr",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.takeoff.launcher",
+                        "title": "launcher",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.takeoff.launcher.acc",
+                        "title": "acc",
+                        "type": "byte",
+                        "units": "m/s^2"
+                    },
+                    {
+                        "name": "shiva.takeoff.launcher.tdelay",
+                        "title": "tdelay",
+                        "type": "real",
+                        "units": "s"
+                    },
+                    {
+                        "name": "shiva.takeoff.launcher.cdelay",
+                        "title": "cdelay",
+                        "type": "real",
+                        "units": "s"
+                    },
+                    {
+                        "name": "shiva.landing",
+                        "title": "Landing",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.landing.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "runway,parachute,helipad"
+                    },
+                    {
+                        "name": "shiva.landing.hsrc",
+                        "title": "hsrc",
+                        "type": "option",
+                        "units": "default,gps"
+                    },
+                    {
+                        "name": "shiva.landing.agl",
+                        "title": "agl",
+                        "type": "word",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.landing.runcheck",
+                        "title": "runcheck",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "shiva.landing.app",
+                        "title": "app",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.landing.app.Kp",
+                        "title": "Kp",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.landing.app.thr",
+                        "title": "thr",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "shiva.landing.app.cap",
+                        "title": "cap",
+                        "type": "real"
+                    },
+                    {
+                        "name": "shiva.landing.flare",
+                        "title": "flare",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.landing.flare.alt",
+                        "title": "alt",
+                        "type": "byte",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.landing.flare.pitch",
+                        "title": "pitch",
+                        "type": "real",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.landing.flare.sink",
+                        "title": "sink",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.landing.touch",
+                        "title": "touch",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.landing.touch.alt",
+                        "title": "alt",
+                        "type": "byte",
+                        "units": "m"
+                    },
+                    {
+                        "name": "shiva.landing.touch.pitch",
+                        "title": "pitch",
+                        "type": "byte",
+                        "units": "deg"
+                    },
+                    {
+                        "name": "shiva.landing.touch.VS1G",
+                        "title": "VS1G",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.landing.run",
+                        "title": "run",
+                        "type": "group"
+                    },
+                    {
+                        "name": "shiva.landing.run.speed",
+                        "title": "speed",
+                        "type": "byte",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "shiva.landing.run.acc",
+                        "title": "acc",
+                        "type": "byte",
+                        "units": "m/s^2"
+                    },
+                    {
+                        "name": "shiva.landing.run.alt",
+                        "title": "alt",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "shiva.landing.run.brakes",
+                        "title": "brakes",
+                        "type": "byte",
+                        "units": "%/s"
+                    },
+                    {
+                        "name": "shiva.landing.run.thr",
+                        "title": "thr",
+                        "type": "option",
+                        "units": "cut,override,shutdown,ignore"
+                    },
+                    {
+                        "name": "script",
+                        "title": "Script",
+                        "type": "group"
+                    },
+                    {
+                        "name": "script.restart",
+                        "title": "Restart",
+                        "type": "command"
+                    },
+                    {
+                        "name": "script.start",
+                        "title": "Start",
+                        "type": "command"
+                    },
+                    {
+                        "name": "script.stop",
+                        "title": "Stop",
+                        "type": "command"
+                    },
+                    {
+                        "name": "script.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "manual,auto"
+                    },
+                    {
+                        "name": "script.code",
+                        "title": "code",
+                        "type": "script"
+                    },
+                    {
+                        "name": "protocols",
+                        "title": "Protocols",
+                        "type": "group"
+                    },
+                    {
+                        "name": "protocols.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "protocols.sbus",
+                        "title": "SBUS",
+                        "type": "group"
+                    },
+                    {
+                        "name": "protocols.sbus.sbusctr",
+                        "title": "CTR",
+                        "type": "group"
+                    },
+                    {
+                        "name": "protocols.sbus.sbusctr.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,NODE,LAN"
+                    },
+                    {
+                        "name": "protocols.sbus.sbusctr.id",
+                        "title": "id",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "protocols.sbus.sbusctr.interval",
+                        "title": "interval",
+                        "type": "option",
+                        "units": "7ms,20ms,100ms,500ms"
+                    },
+                    {
+                        "name": "protocols.sbus.sbusrc",
+                        "title": "RC",
+                        "type": "group"
+                    },
+                    {
+                        "name": "protocols.sbus.sbusrc.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,NODE,LAN"
+                    },
+                    {
+                        "name": "protocols.sbus.sbusrc.id",
+                        "title": "id",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "protocols.sbus.sbusrc.ext",
+                        "title": "ext",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "protocols.sbus.sbusrc.chrc",
+                        "title": "chrc",
+                        "type": "byte"
+                    },
+                    {
+                        "array": 16,
+                        "name": "protocols.sbus.sbusrc.bind",
+                        "title": "bind",
+                        "type": "bind"
+                    },
+                    {
+                        "name": "protocols.jetcat",
+                        "title": "JETCAT",
+                        "type": "group"
+                    },
+                    {
+                        "name": "protocols.jetcat.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,NODE,LAN"
+                    },
+                    {
+                        "name": "protocols.jetcat.id",
+                        "title": "id",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "protocols.swiwin",
+                        "title": "SWIWIN",
+                        "type": "group"
+                    },
+                    {
+                        "name": "protocols.swiwin.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,NODE,LAN"
+                    },
+                    {
+                        "name": "protocols.swiwin.id",
+                        "title": "id",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "protocols.swiwin.tlm",
+                        "title": "tlm",
+                        "type": "group"
+                    },
+                    {
+                        "array": 9,
+                        "name": "protocols.swiwin.tlm.bind",
+                        "title": "bind",
+                        "type": "bind"
+                    },
+                    {
+                        "array": 9,
+                        "name": "protocols.swiwin.tlm.mult",
+                        "title": "mult",
+                        "type": "real"
+                    },
+                    {
+                        "array": 9,
+                        "name": "protocols.swiwin.tlm.label",
+                        "title": "label",
+                        "type": "string"
+                    },
+                    {
+                        "name": "protocols.swiwin.status",
+                        "title": "status",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "protocols.canas",
+                        "title": "CANAS",
+                        "type": "group"
+                    },
+                    {
+                        "name": "protocols.canas.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,NODE,LAN"
+                    },
+                    {
+                        "name": "protocols.canas.id",
+                        "title": "id",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "protocols.canas.nodeID",
+                        "title": "nodeID",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "protocols.canas.security",
+                        "title": "security",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "protocols.canas.interval",
+                        "title": "interval",
+                        "type": "option",
+                        "units": "10ms,50ms,100ms"
+                    },
+                    {
+                        "name": "protocols.canas.ctr",
+                        "title": "ctr",
+                        "type": "group"
+                    },
+                    {
+                        "array": 8,
+                        "name": "protocols.canas.ctr.MsgID",
+                        "title": "MsgID",
+                        "type": "word"
+                    },
+                    {
+                        "array": 8,
+                        "name": "protocols.canas.ctr.OutCH",
+                        "title": "OutCH",
+                        "type": "byte"
+                    },
+                    {
+                        "array": 8,
+                        "name": "protocols.canas.ctr.FbID",
+                        "title": "FbID",
+                        "type": "word"
+                    },
+                    {
+                        "array": 8,
+                        "name": "protocols.canas.ctr.FbBind",
+                        "title": "FbBind",
+                        "type": "bind"
+                    },
+                    {
+                        "array": 8,
+                        "name": "protocols.canas.ctr.FbMult",
+                        "title": "FbMult",
+                        "type": "real"
+                    },
+                    {
+                        "array": 8,
+                        "name": "protocols.canas.ctr.FbBias",
+                        "title": "FbBias",
+                        "type": "real"
+                    },
+                    {
+                        "name": "protocols.canas.tx",
+                        "title": "tx",
+                        "type": "group"
+                    },
+                    {
+                        "array": 6,
+                        "name": "protocols.canas.tx.ID",
+                        "title": "ID",
+                        "type": "word"
+                    },
+                    {
+                        "array": 6,
+                        "name": "protocols.canas.tx.Bind",
+                        "title": "Bind",
+                        "type": "bind"
+                    },
+                    {
+                        "array": 6,
+                        "name": "protocols.canas.tx.Type",
+                        "title": "Type",
+                        "type": "option",
+                        "units": "FLOAT,LONG,ULONG,SHORT,USHORT,CHAR,UCHAR"
+                    },
+                    {
+                        "array": 6,
+                        "name": "protocols.canas.tx.label",
+                        "title": "label",
+                        "type": "string"
+                    },
+                    {
+                        "name": "protocols.canas.rx",
+                        "title": "rx",
+                        "type": "group"
+                    },
+                    {
+                        "array": 6,
+                        "name": "protocols.canas.rx.ID",
+                        "title": "ID",
+                        "type": "word"
+                    },
+                    {
+                        "array": 6,
+                        "name": "protocols.canas.rx.Bind",
+                        "title": "Bind",
+                        "type": "bind"
+                    },
+                    {
+                        "array": 6,
+                        "name": "protocols.canas.rx.label",
+                        "title": "label",
+                        "type": "string"
+                    },
+                    {
+                        "name": "protocols.volz",
+                        "title": "VOLZ",
+                        "type": "group"
+                    },
+                    {
+                        "name": "protocols.volz.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,NODE,LAN"
+                    },
+                    {
+                        "name": "protocols.volz.id",
+                        "title": "id",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "protocols.volz.ctr",
+                        "title": "ctr",
+                        "type": "group"
+                    },
+                    {
+                        "array": 8,
+                        "name": "protocols.volz.ctr.ch",
+                        "title": "ch",
+                        "type": "byte"
+                    },
+                    {
+                        "array": 8,
+                        "name": "protocols.volz.ctr.tmp",
+                        "title": "tmp",
+                        "type": "bind"
+                    },
+                    {
+                        "array": 8,
+                        "name": "protocols.volz.ctr.pos",
+                        "title": "pos",
+                        "type": "bind"
+                    },
+                    {
+                        "name": "protocols.volz.cnt",
+                        "title": "cnt",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "protocols.mavlink",
+                        "title": "MAVLINK",
+                        "type": "group"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavev",
+                        "title": "EV",
+                        "type": "group"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavev.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,NODE,LAN"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavev.id",
+                        "title": "id",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavev.pri",
+                        "title": "pri",
+                        "type": "option",
+                        "units": "primary,secondary,failsafe,auxillary"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavev.debug",
+                        "title": "debug",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavev.vel",
+                        "title": "vel",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavev.hpos",
+                        "title": "hpos",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavev.vpos",
+                        "title": "vpos",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavgps",
+                        "title": "GPS",
+                        "type": "group"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavgps.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,NODE,LAN"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavgps.id",
+                        "title": "id",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavgps.pri",
+                        "title": "pri",
+                        "type": "option",
+                        "units": "primary,secondary,failsafe,auxillary"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavrc",
+                        "title": "RC",
+                        "type": "group"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavrc.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,NODE,LAN"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavrc.id",
+                        "title": "id",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavrc.hpos",
+                        "title": "hpos",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavrc.vpos",
+                        "title": "vpos",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "protocols.mavlink.mavrc.vel",
+                        "title": "vel",
+                        "type": "option",
+                        "units": "off,on"
+                    },
+                    {
+                        "name": "controls",
+                        "title": "Controls",
+                        "type": "group"
+                    },
+                    {
+                        "name": "controls.mixer",
+                        "title": "mixer",
+                        "type": "group"
+                    },
+                    {
+                        "array": 32,
+                        "name": "controls.mixer.bind",
+                        "title": "bind",
+                        "type": "bind"
+                    },
+                    {
+                        "array": 32,
+                        "name": "controls.mixer.mult",
+                        "title": "mult",
+                        "type": "real"
+                    },
+                    {
+                        "array": 32,
+                        "name": "controls.mixer.diff",
+                        "title": "diff",
+                        "type": "real"
+                    },
+                    {
+                        "array": 32,
+                        "name": "controls.mixer.speed",
+                        "title": "speed",
+                        "type": "real"
+                    },
+                    {
+                        "array": 32,
+                        "name": "controls.mixer.ch",
+                        "title": "ch",
+                        "type": "byte"
+                    },
+                    {
+                        "array": 24,
+                        "name": "controls.mixer.ch_min",
+                        "title": "ch_min",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "array": 24,
+                        "name": "controls.mixer.ch_max",
+                        "title": "ch_max",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "array": 24,
+                        "name": "controls.mixer.ch_zero",
+                        "title": "ch_zero",
+                        "type": "real",
+                        "units": "%"
+                    },
+                    {
+                        "array": 24,
+                        "name": "controls.mixer.ch_xpl",
+                        "title": "ch_xpl",
+                        "type": "text"
+                    },
+                    {
+                        "name": "vcp",
+                        "title": "Interfaces",
+                        "type": "group"
+                    },
+                    {
+                        "name": "vcp.udp1",
+                        "title": "udp1",
+                        "type": "group"
+                    },
+                    {
+                        "name": "vcp.udp1.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,NODE,LAN,NMT,BUS,TELEMETRY,IDENT"
+                    },
+                    {
+                        "name": "vcp.udp1.name",
+                        "title": "name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "vcp.udp1.id",
+                        "title": "id",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "vcp.udp1.host",
+                        "title": "host",
+                        "type": "string"
+                    },
+                    {
+                        "name": "vcp.udp1.dport",
+                        "title": "dport",
+                        "type": "word"
+                    },
+                    {
+                        "name": "vcp.udp1.port",
+                        "title": "port",
+                        "type": "word"
+                    },
+                    {
+                        "name": "vcp.udp1.codec",
+                        "title": "codec",
+                        "type": "option",
+                        "units": "off,COBS"
+                    },
+                    {
+                        "name": "vcp.udp2",
+                        "title": "udp2",
+                        "type": "group"
+                    },
+                    {
+                        "name": "vcp.udp2.mode",
+                        "title": "mode",
+                        "type": "option",
+                        "units": "off,NODE,LAN,NMT,BUS,TELEMETRY,IDENT"
+                    },
+                    {
+                        "name": "vcp.udp2.name",
+                        "title": "name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "vcp.udp2.id",
+                        "title": "id",
+                        "type": "byte"
+                    },
+                    {
+                        "name": "vcp.udp2.host",
+                        "title": "host",
+                        "type": "string"
+                    },
+                    {
+                        "name": "vcp.udp2.dport",
+                        "title": "dport",
+                        "type": "word"
+                    },
+                    {
+                        "name": "vcp.udp2.port",
+                        "title": "port",
+                        "type": "word"
+                    },
+                    {
+                        "name": "vcp.udp2.codec",
+                        "title": "codec",
+                        "type": "option",
+                        "units": "off,COBS"
+                    },
+                    {
+                        "name": "sim",
+                        "title": "Simulator",
+                        "type": "group"
+                    },
+                    {
+                        "name": "sim.imu",
+                        "title": "IMU",
+                        "type": "group"
+                    },
+                    {
+                        "name": "sim.imu.noise",
+                        "title": "noise",
+                        "type": "group"
+                    },
+                    {
+                        "name": "sim.imu.noise.gyro",
+                        "title": "gyro",
+                        "type": "real",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "sim.imu.noise.acc",
+                        "title": "acc",
+                        "type": "real",
+                        "units": "m/s^2"
+                    },
+                    {
+                        "name": "sim.imu.noise.mag",
+                        "title": "mag",
+                        "type": "real",
+                        "units": "mgauss"
+                    },
+                    {
+                        "name": "sim.imu.bias",
+                        "title": "bias",
+                        "type": "group"
+                    },
+                    {
+                        "name": "sim.imu.bias.gyro",
+                        "title": "gyro",
+                        "type": "group"
+                    },
+                    {
+                        "name": "sim.imu.bias.gyro.roll",
+                        "title": "roll",
+                        "type": "real",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "sim.imu.bias.gyro.pitch",
+                        "title": "pitch",
+                        "type": "real",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "sim.imu.bias.gyro.yaw",
+                        "title": "yaw",
+                        "type": "real",
+                        "units": "deg/s"
+                    },
+                    {
+                        "name": "sim.imu.bias.acc",
+                        "title": "acc",
+                        "type": "group"
+                    },
+                    {
+                        "name": "sim.imu.bias.acc.Ax",
+                        "title": "Ax",
+                        "type": "real",
+                        "units": "m/s^2"
+                    },
+                    {
+                        "name": "sim.imu.bias.acc.Ay",
+                        "title": "Ay",
+                        "type": "real",
+                        "units": "m/s^2"
+                    },
+                    {
+                        "name": "sim.imu.bias.acc.Az",
+                        "title": "Az",
+                        "type": "real",
+                        "units": "m/s^2"
+                    },
+                    {
+                        "name": "sim.imu.bias.mag",
+                        "title": "mag",
+                        "type": "group"
+                    },
+                    {
+                        "name": "sim.imu.bias.mag.Hx",
+                        "title": "Hx",
+                        "type": "real",
+                        "units": "mgauss"
+                    },
+                    {
+                        "name": "sim.imu.bias.mag.Hy",
+                        "title": "Hy",
+                        "type": "real",
+                        "units": "mgauss"
+                    },
+                    {
+                        "name": "sim.imu.bias.mag.Hz",
+                        "title": "Hz",
+                        "type": "real",
+                        "units": "mgauss"
+                    },
+                    {
+                        "name": "sim.gps",
+                        "title": "GPS",
+                        "type": "group"
+                    },
+                    {
+                        "name": "sim.gps.vel",
+                        "title": "vel",
+                        "type": "real",
+                        "units": "m/s"
+                    },
+                    {
+                        "name": "sim.gps.herr",
+                        "title": "herr",
+                        "type": "bind"
+                    },
+                    {
+                        "name": "sim.baro",
+                        "title": "Baro",
+                        "type": "group"
+                    },
+                    {
+                        "name": "sim.baro.noise",
+                        "title": "noise",
+                        "type": "real",
+                        "units": "mbar"
+                    },
+                    {
+                        "name": "sim.baro.bias",
+                        "title": "bias",
+                        "type": "real",
+                        "units": "mbar"
+                    },
+                    {
+                        "name": "sim.baro.mult",
+                        "title": "mult",
+                        "type": "real"
+                    },
+                    {
+                        "name": "sim.pitot",
+                        "title": "Pitot",
+                        "type": "group"
+                    },
+                    {
+                        "name": "sim.pitot.noise",
+                        "title": "noise",
+                        "type": "real",
+                        "units": "Pa"
+                    },
+                    {
+                        "name": "sim.pitot.bias",
+                        "title": "bias",
+                        "type": "real",
+                        "units": "Pa"
+                    },
+                    {
+                        "name": "sim.pitot.keas",
+                        "title": "keas",
+                        "type": "real"
+                    },
+                    {
+                        "name": "sim.agl",
+                        "title": "AGL",
+                        "type": "group"
+                    },
+                    {
+                        "name": "sim.agl.pwr",
+                        "title": "pwr",
+                        "type": "option",
+                        "units": "off,on,auto"
+                    },
+                    {
+                        "name": "sim.agl.err",
+                        "title": "err",
+                        "type": "byte",
+                        "units": "%"
+                    },
+                    {
+                        "name": "sim.agl.herr",
+                        "title": "herr",
+                        "type": "bind"
+                    },
+                    {
+                        "name": "sim.usr",
+                        "title": "USR",
+                        "type": "group"
+                    },
+                    {
+                        "name": "sim.usr.sensors",
+                        "title": "sensors",
+                        "type": "group"
+                    },
+                    {
+                        "array": 16,
+                        "name": "sim.usr.sensors.bind",
+                        "title": "bind",
+                        "type": "bind"
+                    },
+                    {
+                        "array": 16,
+                        "name": "sim.usr.sensors.mult",
+                        "title": "mult",
+                        "type": "real"
+                    },
+                    {
+                        "array": 16,
+                        "name": "sim.usr.sensors.bias",
+                        "title": "bias",
+                        "type": "real"
+                    },
+                    {
+                        "array": 16,
+                        "name": "sim.usr.sensors.data_xpl",
+                        "title": "data_xpl",
+                        "type": "text"
+                    }
+                ],
+                "time": 1789756334221
+            },
+            "info": {
+                "busy": false,
+                "files": [
+                    "conf",
+                    "dict",
+                    "mission",
+                    "script"
+                ],
+                "format": 0,
+                "hardware": "APX",
+                "hash": "6F7DDE4D",
+                "host": {
+                    "hostname": "slava-2",
+                    "uid": "B3C7DF10A252A3D9767F5C467C56A7C8B5D23065",
+                    "username": "vs"
+                },
+                "name": "sim",
+                "reconf": false,
+                "uid": "73696D2E4150580000000000",
+                "version": "11.2.24"
+            },
+            "time": 1793205902444,
+            "values": {
+                "controls.mixer.bind": [
+                    "ctr.att.ail",
+                    "ctr.att.elv",
+                    "ctr.eng.thr",
+                    "ctr.att.rud",
+                    "ctr.wing.flaps",
+                    "ctr.str.brake",
+                    "ctr.wing.airbrk",
+                    "ctr.str.rud"
+                ],
+                "controls.mixer.ch": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    4
+                ],
+                "controls.mixer.ch_max": [
+                    100,
+                    100,
+                    100,
+                    100,
+                    100,
+                    100,
+                    100,
+                    100
+                ],
+                "controls.mixer.ch_min": [
+                    -100,
+                    -100,
+                    null,
+                    -100,
+                    null,
+                    null,
+                    null,
+                    -100
+                ],
+                "controls.mixer.ch_xpl": [
+                    "sim/joystick/yoke_roll_ratio",
+                    "sim/joystick/yoke_pitch_ratio",
+                    "sim/flightmodel/engine/ENGN_thro_use[0]",
+                    "sim/flightmodel/controls/rud_trim",
+                    "sim/flightmodel/controls/flaprqst",
+                    "sim/flightmodel/controls/parkbrake",
+                    "sim/flightmodel/controls/sbrkrqst",
+                    "sim/joystick/yoke_heading_ratio"
+                ],
+                "controls.mixer.mult": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ],
+                "ins.acc.lpf": 30,
+                "ins.agl.gnd": 0.1,
+                "ins.agl.max": 50,
+                "ins.agl.min": 0.3,
+                "ins.agl.spd": 100,
+                "ins.air.min": 6,
+                "ins.debug": "info",
+                "ins.gyro.dlpf": 30,
+                "ins.gyro.lpf": 30,
+                "ins.gyro.nfbw": 20,
+                "ins.mode": "local",
+                "ins.pos.bearing": 45,
+                "ins.pos.dist": 100,
+                "ins.pos.gate": 10,
+                "ins.pos.gnss": "always",
+                "ins.pos.sacc": 1,
+                "label": "S1B",
+                "shiva.alt.Ki": 0.05,
+                "shiva.alt.Kp": 0.1,
+                "shiva.alt.slew": 1,
+                "shiva.alt.tc": 20,
+                "shiva.bearing.damp": 0.9,
+                "shiva.bearing.dist": 25,
+                "shiva.bearing.radius": 50,
+                "shiva.bearing.trig": 10,
+                "shiva.eng.rpm.cruise": 5000,
+                "shiva.eng.rpm.filter.err": 100,
+                "shiva.eng.rpm.filter.proc": 0.2,
+                "shiva.eng.rpm.filter.rate": 0.05,
+                "shiva.eng.rpm.max": 7000,
+                "shiva.eng.rpm.min": 2500,
+                "shiva.eng.thr.max": 100,
+                "shiva.eng.thr.slew": 200,
+                "shiva.eng.thr.start": 50,
+                "shiva.flaps.min": 10,
+                "shiva.flaps.takeoff": 20,
+                "shiva.landing.agl": 45,
+                "shiva.landing.app.Kp": 0.1,
+                "shiva.landing.app.cap": 1,
+                "shiva.landing.app.thr": 5,
+                "shiva.landing.flare.alt": 20,
+                "shiva.landing.flare.pitch": 3,
+                "shiva.landing.flare.sink": 1,
+                "shiva.landing.run.acc": 5,
+                "shiva.landing.run.alt": "on",
+                "shiva.landing.run.brakes": 50,
+                "shiva.landing.run.speed": 15,
+                "shiva.landing.run.thr": "ignore",
+                "shiva.landing.touch.VS1G": 28,
+                "shiva.landing.touch.alt": 5,
+                "shiva.landing.touch.pitch": 6,
+                "shiva.mode": "local",
+                "shiva.perf.GS": 2,
+                "shiva.perf.VC": 25,
+                "shiva.perf.VNE": 45,
+                "shiva.perf.VNO": 30,
+                "shiva.perf.VSO": 20,
+                "shiva.perf.VY": 25,
+                "shiva.perf.acc": 7,
+                "shiva.perf.altitude": 200,
+                "shiva.perf.climb": 6,
+                "shiva.perf.ld": 12,
+                "shiva.perf.mtow": 120,
+                "shiva.perf.radius": 700,
+                "shiva.perf.sink": 4,
+                "shiva.pitch.Ki": 3.5,
+                "shiva.pitch.Kp": 6,
+                "shiva.pitch.Li": 25,
+                "shiva.pitch.Lo": 100,
+                "shiva.pitch.Lp": 40,
+                "shiva.pitch.cmd.max": 20,
+                "shiva.pitch.cmd.slew": 10,
+                "shiva.pitch.ktas": "on",
+                "shiva.pitch.tc": 0.5,
+                "shiva.pitch.trim.stab": 100,
+                "shiva.roll.Ki": 2.5,
+                "shiva.roll.Kp": 2,
+                "shiva.roll.Li": 10,
+                "shiva.roll.Lo": 100,
+                "shiva.roll.Lp": 40,
+                "shiva.roll.cmd.max": 45,
+                "shiva.roll.cmd.slew": 40,
+                "shiva.roll.gain.stab": -0.3,
+                "shiva.roll.ktas": "on",
+                "shiva.roll.tc": 0.1,
+                "shiva.safety.geo": "avoid",
+                "shiva.spd.Ki": 0.6,
+                "shiva.spd.Kp": 0.5,
+                "shiva.spd.Li": 15,
+                "shiva.spd.slew": 1,
+                "shiva.spd.tc": 6,
+                "shiva.spd.weight": 1,
+                "shiva.spd.wgain": 1,
+                "shiva.takeoff.climb.altitude": 25,
+                "shiva.takeoff.climb.pitch": 10,
+                "shiva.takeoff.climb.thr": 90,
+                "shiva.takeoff.run.speed": 18,
+                "shiva.taxi.brakes.Kd": 25,
+                "shiva.taxi.brakes.Kp": 10,
+                "shiva.taxi.str.Ki": 0.1,
+                "shiva.taxi.str.Kp": 5,
+                "shiva.taxi.str.Li": 5,
+                "shiva.taxi.str.Lp": 1000,
+                "shiva.taxi.str.gain": 0.1,
+                "shiva.taxi.str.tc": 2.5,
+                "shiva.taxi.track.damp": 1.7,
+                "shiva.taxi.track.dist": 6,
+                "shiva.taxi.track.trig": 15,
+                "shiva.yaw.Ki": 1.1,
+                "shiva.yaw.Kp": 6,
+                "shiva.yaw.Li": 5,
+                "shiva.yaw.Lo": 100,
+                "shiva.yaw.Lp": 40,
+                "shiva.yaw.gain.high": 0.5,
+                "shiva.yaw.gain.low": 2.5,
+                "shiva.yaw.slip.gain": 1,
+                "shiva.yaw.slip.turn": 1,
+                "shiva.yaw.slip.type": "sensor",
+                "shiva.yaw.tc": 2.5,
+                "sim.agl.pwr": "auto",
+                "sim.baro.noise": 0.01,
+                "sim.gps.vel": 0.1,
+                "sim.imu.noise.acc": 0.5,
+                "sim.imu.noise.gyro": 0.1,
+                "sim.imu.noise.mag": 0.01,
+                "sim.pitot.noise": 0.01,
+                "telemetry.mode": "always"
+            }
+        }
+    ],
+    "time": 1793205902444,
+    "title": "S1B",
+    "unit": {
+        "name": "SIM",
+        "time": 1793205901831,
+        "type": "UAV",
+        "uid": "73696D2E415058000053494D"
+    }
+}
